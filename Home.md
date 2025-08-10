@@ -7,7 +7,7 @@
 - Morero Genaro
 
 ## Entregas
-[Entrega 1](https://github.com/NicolasCaluva/ing-web/wiki/Home)
+[Entrega 1](https://github.com/NicolasCaluva/ing-web/wiki/Entrega1)
 
 1. Justificación del proyecto
 2. Análisis competitivo
