@@ -104,13 +104,13 @@ Una escuela observa que su información en internet es incompleta o desactualiza
 
 6. Actualiza la información cuando cambian fechas, requisitos o carreras.
 
-### Escenario 3 – Moderador que gestiona comentarios y aprueba escuelas
+### Escenario 3 – Administrador que gestiona comentarios y usuarios
 **Necesidad/Motivación:**
-El moderador del sitio es responsable de mantener un entorno respetuoso y confiable. Debe eliminar comentarios con insultos o información falsa, y aprobar los perfiles de escuelas que cargan sus datos para que estén visibles al público.
+El administrador del sitio es responsable de mantener un entorno respetuoso y confiable. Debe eliminar comentarios con insultos o información falsa, sancionar y banear a los usuarios según corresponda.
 
 **Pasos en el sitio:**
 
-1. El moderador ingresa a la plataforma con su cuenta de administrador.
+1. El administrador ingresa a la plataforma con su cuenta.
 
 2. Accede a la sección de Comentarios reportados para revisar el contenido señalado por los usuarios.
 
@@ -119,19 +119,5 @@ El moderador del sitio es responsable de mantener un entorno respetuoso y confia
     - Si contiene insultos, lenguaje ofensivo o información falsa, lo elimina y, si corresponde, advierte o sanciona al usuario.
 
     - Si el comentario cumple con las normas, lo mantiene publicado.
-
-4. Ingresa a la sección de Escuelas pendientes de aprobación.
-
-5. Revisa que la información cargada por la institución sea clara, veraz y completa:
-
-    - Datos de contacto.
-
-    - Ubicación.
-
-    - Terminalidades y plan de estudios.
-
-    - Si la información es correcta, aprueba el perfil para que aparezca en los resultados de búsqueda.
-
-    - Si la información es incorrecta o incompleta, solicita modificaciones a la institución antes de aprobarla.
 
 
