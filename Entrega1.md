@@ -84,7 +84,7 @@ Una escuela observa que su información en internet es incompleta o desactualiza
 
 2. Completa el registro utilizando el correo institucional y crea una contraseña.
 
-3. Recibe un código de verificación en su correo institucional y lo ingresa para validar la cuenta.
+3. Si el correo es válido (termina en santafe.edu.ar, recibe un código de verificación en su correo institucional y lo ingresa para validar la cuenta.
 
 4. Completa el perfil institucional con:
 
@@ -98,14 +98,11 @@ Una escuela observa que su información en internet es incompleta o desactualiza
 
     - Fechas y requisitos de inscripción.
 
+    Cuando complete una cantidad de datos mínimos exigidos por la web aparecerá visible para los usuarios en la página principal.
 
-5. Envía el perfil para aprobación por parte de un moderador.
+5. La escuela puede responder comentarios y leer opiniones de padres, alumnos y exalumnos.
 
-6. Una vez aprobado, el perfil aparece en los resultados de búsqueda de los usuarios.
-
-7. La escuela puede responder comentarios y leer opiniones de padres, alumnos y exalumnos.
-
-8. Actualiza la información cuando cambian fechas, requisitos o carreras.
+6. Actualiza la información cuando cambian fechas, requisitos o carreras.
 
 ### Escenario 3 – Moderador que gestiona comentarios y aprueba escuelas
 **Necesidad/Motivación:**
