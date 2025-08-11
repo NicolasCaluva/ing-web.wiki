@@ -6,13 +6,13 @@ Elegimos este proyecto porque vivimos en carne propia la dificultad que tuvieron
 
 ## Competencia
 ### Google:
- Al buscar escuelas secundarias en Rafaela, Google muestra un listado general. Sin embargo, su interfaz no está diseñada específicamente para este tipo de búsqueda, lo que la vuelve poco intuitiva para los usuarios. Muchas escuelas no tienen información actualizada, y en muchos casos, los enlaces redirigen a sitios web propios que están caídos o desactualizados. Además, no permite filtrar por ubicación, orientación ni carrera, lo que obliga al usuario a ingresar a cada página individualmente para obtener esa información.
+Al buscar escuelas secundarias en Rafaela, Google muestra un listado general. Sin embargo, su interfaz no está diseñada específicamente para este tipo de búsqueda, lo que la vuelve poco intuitiva para los usuarios. Muchas escuelas no tienen información actualizada, y en muchos casos, los enlaces redirigen a sitios web propios que están caídos o desactualizados. Además, no permite filtrar por ubicación, orientación ni carrera, lo que obliga al usuario a ingresar a cada página individualmente para obtener esa información.
 - Ventaja de nuestra propuesta: interfaz clara, filtros útiles y toda la información reunida en un solo lugar.
 - Desventaja: Google es una plataforma ya instalada, confiable y utilizada por la mayoría de las personas. También tiene mayor visibilidad en los resultados de búsqueda, lo que puede dificultar que nuestra página se posicione al inicio.
 
 
 ### Página de la provincia:
- Presenta un listado de escuelas en un formato poco práctico: toda la información está condensada en una sola hoja tipo A4 (PDF), con una simple lista que apenas incluye la dirección de cada escuela. No permite buscar ni filtrar por carreras ni por zona.
+Presenta un listado de escuelas en un formato poco práctico: toda la información está condensada en una sola hoja tipo A4 (PDF), con una simple lista que apenas incluye la dirección de cada escuela. No permite buscar ni filtrar por carreras ni por zona.
 - Ventaja de nuestra propuesta: mayor nivel de detalle, navegación más cómoda y diseño pensado para facilitar la búsqueda.
 - Desventaja: al ser una fuente oficial, puede generar más confianza inicial en algunos usuarios.
 
@@ -21,6 +21,11 @@ Elegimos este proyecto porque vivimos en carne propia la dificultad que tuvieron
 También ofrece un listado de escuelas, pero incompleto y con escasa información. Al igual que la página provincial, no permite filtrar y no tiene detalles relevantes para quienes buscan opciones educativas.
 - Ventaja de nuestra propuesta: información más completa, actualizada y accesible.
 - Desventaja: debemos lograr que los usuarios conozcan y confíen en nuestra plataforma como alternativa.
+
+### Visitas presenciales a las escuelas:
+Actualmente lo más común es que las familias opten por recorrer personalmente las instituciones para obtener información. Esto les permite conocer las instalaciones, hablar con el personal, y sacarse las dudas en el momento. Pero es un proceso que requiere tiempo, coordinación y quizás, hasta conseguir turnos previamente.
+- Ventaja de nuestra propuesta: evita desplazamientos innecesarios, centraliza la información y permite que la familia compare opciones desde cualquier lugar y en cualquier momento.
+- Desventaja: la experiencia presencial permite percibir el ambiente de la institución y obtener impresiones directas que una plataforma online no puede replicar totalmente.
 
 
 ## Identificación de usuarios
