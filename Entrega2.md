@@ -1,1 +1,2 @@
-.
+- Diagrama de flujo de estados de usuarios: [link al diagrama (pendiente)](https://github.com/NicolasCaluva/ing-web/wiki/Entrega2)
+- Diagrama de flujo de estados de registración de usuarios: [link al diagrama](https://lucid.app/lucidchart/546d4d62-11c8-47f2-b0bc-da875fcd5efa/edit?viewport_loc=-1638%2C-354%2C1891%2C875%2C0_0&invitationId=inv_0f9c5708-75d3-4d65-aeb3-0ee6855dbade)
