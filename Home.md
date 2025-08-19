@@ -16,3 +16,6 @@
     - Perfiles de usuarios
 4. Escenarios de uso
 
+[Entrega 2](https://github.com/NicolasCaluva/ing-web/wiki/Entrega2)
+
+- Flujo de estados y flujo de páginas de usuarios
