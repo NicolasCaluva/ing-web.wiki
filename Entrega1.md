@@ -48,14 +48,11 @@ Muchas familias suelen recurrir a la experiencia de amigos, vecinos o familiares
 - **Administradores:** Administradores del sitio que van a moderar los comentarios y las publicaciones.
 
 ### Perfiles de usuario
-- Juan Pérez: Juan es un alumno de séptimo grado de primaria que quiere ser Arquitecto cuando sea mayor, entonces quiere averiguar en la escuela técnica por la terminalidad de Maestro Mayor de Obras. Al entrar al sitio buscará la escuela técnica, hará click y la web lo llevará a la página donde se muestre la información de la escuela. En esta página podrá ver dirección, email de contacto, número telefónico, las distintas terminalidades que tiene, plan de estudio de las terminalidades y qué tiene que hacer para poder inscribirse. También podrá ver opiniones de otras personas que hayan publicado (alumnos actuales y exalumnos).
-Juan podría ver la información si quisiera, y podría contactarse con la institución directamente desde el sitio web si registra una cuenta.
+- Juan Pérez: Juan tiene 13 años y está en séptimo grado de primaria. Le interesa la arquitectura y sueña con ser Arquitecto, por lo que busca información sobre escuelas técnicas con orientación en Maestro Mayor de Obras. Es un adolescente curioso, que usa internet principalmente desde su celular y tiene un nivel intermedio de conocimientos tecnológicos: sabe manejar redes sociales, navegar páginas y ver videos, pero no suele utilizar sitios complejos. Su motivación para entrar al sitio es comparar opciones de escuelas, conocer sus planes de estudio y decidir cuál podría ser la mejor para continuar su formación.
 
-- Escuela Técnica: La escuela técnica nota que no tiene un gran alcance de inscripción de alumnos mediante internet ya que la información que hay de ella en internet no es lo suficientemente clara ni está completa, por lo que decide registrarse en el sitio para poder aumentar el alcance a alumnos de primaria que estén interesados en inscribirse. La persona a cargo del correo institucional de la escuela técnica podrá registrar una cuenta de Institución al nombre de la misma con el correo y una contraseña. Deberá validar que es la entidad oficial que quiere registrarse mediante un código que se enviará al correo, y luego podrá navegar por el sitio. Antes de poder poner su perfil público y que los usuarios visualicen que está registrada en el sitio deberá completar la información mínima que solicitará el sitio (datos de contacto como teléfono, otro correo si no utiliza el institucional), las terminalidades con las que cuenta y una breve descripción de las mismas.
-Podrá leer las opiniones que los usuarios le dejen y también podrá responderlas.
+- María González (representando a una Escuela Técnica): María tiene 42 años y trabaja en el área administrativa de una escuela técnica. Es la encargada del correo institucional y de gestionar la comunicación oficial con familias y estudiantes. Tiene un nivel básico-intermedio en el uso de la computadora: maneja correo electrónico, documentos y redes sociales, pero no es experta en plataformas nuevas. Suele acceder desde una PC de escritorio de la institución. Su motivación para usar el sitio es dar visibilidad a la escuela, mostrar de forma clara las terminalidades que ofrece y facilitar que los estudiantes interesados puedan contactarse.
 
-- Administrador del sitio: El administrador entra a la sección de reportes, mirará los reportes activos, entrará al detalle de uno, leerá la descripción del reporte y el motivo, luego leerá el comentario que realizó el usuario y tomará la decisión de desestimar el reporte o tomar alguna medida sobre el usuario que incumplió con las condiciones impuestas por el sitio (sea advertir al usuario o prohibirle publicar), y luego podrá cerrar el reporte.
-Otro caso será si el administrador está navegando por el sitio y por sus propios medios visualiza una opinión que incumple con las reglas del sitio, por lo que sobre el mismo comentario podrá sancionar al usuario dándole una advertencia o prohibiendole comentar nuevamente, sin necesidad de que haya un reporte sobre el comentario.
+- Santiago López (Administrador del sitio): Santiago tiene 29 años y es el responsable técnico de la plataforma. Es estudiante avanzado de sistemas y trabaja como desarrollador freelance. Tiene un nivel alto de conocimientos informáticos, tanto en programación como en gestión de comunidades online. Generalmente accede al sitio desde una notebook o PC. Su motivación es mantener el espacio ordenado y confiable: revisa reportes de los usuarios, modera comentarios y se asegura de que la información publicada cumpla con las normas de la plataforma.
 
 ## Escenarios
 
@@ -117,21 +114,5 @@ Una escuela observa que su información en internet es incompleta o desactualiza
 5. La escuela puede responder comentarios y leer opiniones de padres, alumnos y exalumnos.
 
 6. Actualiza la información cuando cambian fechas, requisitos o carreras.
-
-### Escenario 3 – Administrador que gestiona comentarios y usuarios
-**Necesidad/Motivación:**
-El administrador del sitio es responsable de mantener un entorno respetuoso y confiable. Debe eliminar comentarios con insultos o información falsa, sancionar y banear a los usuarios según corresponda.
-
-**Pasos en el sitio:**
-
-1. El administrador ingresa a la plataforma con su cuenta.
-
-2. Accede a la sección de Comentarios reportados para revisar el contenido señalado por los usuarios.
-
-3. Evalúa cada comentario:
-
-    - Si contiene insultos, lenguaje ofensivo o información falsa, lo elimina y, si corresponde, advierte o sanciona al usuario.
-
-    - Si el comentario cumple con las normas, lo mantiene publicado.
 
 
