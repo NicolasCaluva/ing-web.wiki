@@ -74,7 +74,8 @@ Pasos en el sitio:
    - Requisitos y fechas de inscripción.  
    - Opiniones y valoraciones de otros padres, alumnos y exalumnos.  
 
----**Escenario 2 – Escuela que se registra y carga su información**
+---
+**Escenario 2 – Escuela que se registra y carga su información**
 
 Necesidad/Motivación: Una escuela quiere aumentar su alcance y visibilidad online, ya que la información disponible en internet es incompleta o desactualizada. Busca mostrar su oferta educativa de manera clara y accesible para las familias.
 
