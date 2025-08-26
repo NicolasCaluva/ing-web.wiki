@@ -84,35 +84,33 @@ Padres que quieren inscribir a su hijo, que está finalizando la primaria, en un
 
     - Opiniones y valoraciones de otros padres, alumnos y exalumnos.
 
-### Escenario 2 – Escuela que quiere aumentar su alcance y visibilidad
+**Escenario 2 – Escuela que se registra y carga su información**
 
-**Necesidad/Motivación:**
-Una escuela observa que su información en internet es incompleta o desactualizada, lo que limita la cantidad de inscripciones. Quiere llegar a más familias y alumnos mostrando su oferta educativa de forma clara y accesible.
+Necesidad/Motivación: Una escuela quiere aumentar su alcance y visibilidad online, ya que la información disponible en internet es incompleta o desactualizada. Busca mostrar su oferta educativa de manera clara y accesible para las familias.
 
-**Pasos en el sitio:**
+Pasos en el sitio:
 
-1. El responsable de la institución ingresa al sitio y selecciona la opción Registrar escuela.
+1. El responsable de la institución ingresa al sitio y selecciona la opción **Registrar escuela**.  
+2. Completa el registro con el correo institucional y una contraseña.  
+3. Si el correo es válido (ejemplo: termina en `santafe.edu.ar`), recibe un código de verificación que debe ingresar para validar la cuenta.  
+4. Completa el perfil institucional con:  
+   - Datos de contacto.  
+   - Ubicación.  
+   - Terminalidades y descripción.  
+   - Plan de estudios.  
+   - Fechas y requisitos de inscripción.  
+5. Una vez cargada la información mínima requerida, la escuela pasa a ser visible en el sitio para los usuarios.  
 
-2. Completa el registro utilizando el correo institucional y crea una contraseña.
+---
 
-3. Si el correo es válido (termina en santafe.edu.ar, recibe un código de verificación en su correo institucional y lo ingresa para validar la cuenta.
+**Escenario 3 – Escuela que gestiona comentarios y valoraciones**
 
-4. Completa el perfil institucional con:
+Necesidad/Motivación: Una escuela quiere conocer las opiniones que dejan padres, alumnos y exalumnos, y responder para mantener una comunicación activa con su comunidad.
 
-    - Datos de contacto.
+Pasos en el sitio:
 
-    - Ubicación.
-
-    - Terminalidades y descripción.
-
-    - Plan de estudios.
-
-    - Fechas y requisitos de inscripción.
-
-    Cuando complete una cantidad de datos mínimos exigidos por la web aparecerá visible para los usuarios en la página principal.
-
-5. La escuela puede responder comentarios y leer opiniones de padres, alumnos y exalumnos.
-
-6. Actualiza la información cuando cambian fechas, requisitos o carreras.
-
+1. El responsable de la institución inicia sesión en el sitio.  
+2. En el panel de administración de la escuela, accede a la sección **Comentarios**.  
+3. Puede filtrar los comentarios por recientes, más valorados o reportados.  
+4. Selecciona un comentario específico y escribe una respuesta que queda visible junto a la opinión original.  
 
