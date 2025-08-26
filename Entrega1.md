@@ -56,35 +56,25 @@ Muchas familias suelen recurrir a la experiencia de amigos, vecinos o familiares
 
 ## Escenarios
 
-### Escenario 1 – Padres que buscan una escuela para su hijo
+**Escenario 1 – Padres que buscan una escuela para su hijo**
 
-**Necesidad/Motivación:**
-Padres que quieren inscribir a su hijo, que está finalizando la primaria, en una escuela secundaria con una orientación específica. Buscan información clara, centralizada y actualizada para tomar una decisión sin tener que visitar múltiples páginas web o comunicarse con cada institución por separado.
+Necesidad/Motivación: Padres que quieren inscribir a su hijo, que está finalizando la primaria, en una escuela secundaria con una orientación específica. Buscan información clara, centralizada y actualizada para tomar una decisión sin tener que visitar múltiples páginas web o comunicarse con cada institución por separado.
 
-**Pasos en el sitio:**
-1. Los padres ingresan a la página principal del sitio.
+Pasos en el sitio:
 
-2. Utilizan el buscador o los filtros para seleccionar:
+1. Los padres ingresan a la página principal del sitio.  
+2. Utilizan el buscador o los filtros para seleccionar:  
+   - Ubicación: ciudad o barrio de interés.  
+   - Tipo de orientación: Técnica, Bachiller, Comercial, etc.  
+   - Terminalidad o carrera específica: por ejemplo, Maestro Mayor de Obras.  
+3. El sitio muestra un listado de escuelas que cumplen con esos criterios.  
+4. Los padres revisan las fichas completas de las escuelas seleccionadas, donde encuentran:  
+   - Dirección, email y teléfono de contacto.  
+   - Terminalidades disponibles y plan de estudios.  
+   - Requisitos y fechas de inscripción.  
+   - Opiniones y valoraciones de otros padres, alumnos y exalumnos.  
 
-    - Ubicación: ciudad o barrio de interés.
-
-    - Tipo de orientación: Técnica, Bachiller, Comercial, etc.
-
-    - Terminalidad o carrera específica: por ejemplo, Maestro Mayor de Obras.
-
-    El sitio muestra un listado de escuelas que cumplen con esos criterios.
-
-3. Los padres revisan las fichas completas de las escuelas seleccionadas, donde encuentran:
-
-    - Dirección, email y teléfono de contacto.
-
-    - Terminalidades disponibles y plan de estudios.
-
-    - Requisitos y fechas de inscripción.
-
-    - Opiniones y valoraciones de otros padres, alumnos y exalumnos.
-
-**Escenario 2 – Escuela que se registra y carga su información**
+---**Escenario 2 – Escuela que se registra y carga su información**
 
 Necesidad/Motivación: Una escuela quiere aumentar su alcance y visibilidad online, ya que la información disponible en internet es incompleta o desactualizada. Busca mostrar su oferta educativa de manera clara y accesible para las familias.
 
