@@ -101,6 +101,6 @@ Pasos en el sitio:
 
 1. El responsable de la institución inicia sesión en el sitio.  
 2. En el panel de administración de la escuela, accede a la sección **Comentarios**.  
-3. Puede filtrar los comentarios por recientes, más valorados o reportados.  
+3. Puede filtrar los comentarios por recientes, más valorados.  
 4. Selecciona un comentario específico y escribe una respuesta que queda visible junto a la opinión original.  
 
