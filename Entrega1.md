@@ -32,6 +32,10 @@ En Rafaela se organiza cada año la Expo Secundarias Rafaela, un evento donde la
 - Ventaja de nuestra propuesta: la información estaría disponible todo el año, sin depender de fechas puntuales ni de la asistencia física al evento. Además de que se actualizara en tiempo real.
 - Desventaja: la Expo Secundarias ofrece contacto cara a cara, respuesta inmediata a dudas y la posibilidad de recibir material físico que algunas familias valoran.
 
+### Conversar con conocidos:
+Muchas familias suelen recurrir a la experiencia de amigos, vecinos o familiares que ya transitaron por determinadas escuelas. Esto les brinda opiniones cercanas y de confianza, aunque subjetivas.
+- Ventaja de nuestra propuesta: ofrece información objetiva y organizada, que no depende solo de experiencias personales.
+- Desventaja: el testimonio cercano transmite vivencias reales y matices que una plataforma digital no siempre logra reflejar.
 
 ## Identificación de usuarios
 
