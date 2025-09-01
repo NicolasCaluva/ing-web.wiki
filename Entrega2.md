@@ -1,5 +1,3 @@
-_Nota: Todos los diagramas inician por el cuadro remarcado en negro_
-
 - Diagrama de flujo de páginas y activación de usuarios
 
 ![Diagrama](https://imgur.com/a/mhm1gau)
