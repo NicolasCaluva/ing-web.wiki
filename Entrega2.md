@@ -1,6 +1,6 @@
 - Diagrama de flujo de páginas y activación de usuarios
 
-![Diagrama](https://imgur.com/gallery/aewq-mhm1gau)
+![Diagrama](https://i.imgur.com/DwjtnIg.png)
 
 
 ---
