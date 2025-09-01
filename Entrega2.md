@@ -1,6 +1,6 @@
 - Diagrama de flujo de páginas y activación de usuarios
 
-![Diagrama](imgur.com/a/mhm1gau.png)
+![Diagrama](<blockquote class="imgur-embed-pub" lang="en" data-id="a/mhm1gau"  ><a href="//imgur.com/a/mhm1gau">aewq</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
 
 
 ---
