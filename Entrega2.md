@@ -1,4 +1,4 @@
-- Diagrama de flujo de páginas y activación de usuarios
+## Diagrama de flujo de páginas y activación de usuarios
 
 ![Diagrama](https://i.imgur.com/DwjtnIg.png)
 
