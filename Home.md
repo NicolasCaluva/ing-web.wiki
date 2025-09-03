@@ -23,4 +23,4 @@
 [Entrega 3](https://github.com/NicolasCaluva/ing-web/wiki/Entrega3)
 
 - Proyecto deployado en donde-estudiar.onrender.com
-- V1 del proyecto
+- V1.0.0
