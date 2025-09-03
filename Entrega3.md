@@ -1,4 +1,4 @@
-- Funcionalidades agregadas a esta versión (V1):
+- Funcionalidades agregadas a esta versión (1.0.0):
     - Un usuario puede registrarse e iniciar sesión para usar funcionalidades del sitio
     - Edición de perfil de usuario: el usuario puede editar los datos de su cuenta desde el menú 'editar perfil'
     - Listado de escuelas con información de cada una: En la página principal se encuentra el listado de las escuelas registradas en el sitio. Este listado se puede filtrar y, además, se puede acceder al detalle de cada escuela para obtener más información de la institución.
