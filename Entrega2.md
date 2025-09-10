@@ -1,8 +1,10 @@
-## Diagrama de flujo de páginas y activación de usuarios
+## Diagrama de flujo de páginas
 
 ![Diagrama](https://i.imgur.com/DwjtnIg.png)
 
+## Diagrama de estado de registro de  usuarios
 
+![Diagrama](https://imgur.com/gallery/img-Ff7PVzU.png)
 ---
 
 URLs importantes para los requisitos de esta entrega
