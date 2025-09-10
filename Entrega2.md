@@ -4,7 +4,7 @@
 
 ## Diagrama de estado de registro de  usuarios
 
-![Diagrama](https://imgur.com/a/Ff7PVzU.png)
+![Diagrama](https://i.imgur.com/TLzUTqW.png)
 ---
 
 URLs importantes para los requisitos de esta entrega
