@@ -1,6 +1,6 @@
 ## Diagrama de flujo de páginas
 
-![Diagrama](https://i.imgur.com/DwjtnIg.png)
+![Diagrama](https://i.imgur.com/M3Cga7a.png)
 
 ## Diagrama de estado de registro de  usuarios
 
